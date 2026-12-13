@@ -7,7 +7,7 @@ app.get("/", (req, res) => {
   res.send(`
         <h1>Welcome to Node.js Demo App!</h1>
         <h2>DevOps Internship - Task 2</h2>
-        <p>CI/CD Pipeline using GitHub Actions and Docker.</p>
+        <p>CI/CD Pipeline using GitHub Actions, Docker and Jenkins.</p>
         <p>Application is running successfully!</p>
     `);
 });
