@@ -1,0 +1,13 @@
+{
+  "name": "task-2-jenkins-cicd",
+  "version": "1.0.0",
+  "description": "DevOps Internship Task 2 - Jenkins CI/CD Pipeline",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
